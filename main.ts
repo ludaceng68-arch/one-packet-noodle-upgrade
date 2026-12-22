@@ -18,6 +18,5 @@ const entryPath = join(outDir, "entry.txt");
 writeFileSync(entryPath, LINE, "utf8");
 if (readFileSync(entryPath, "utf8") !== LINE)
   throw new Error("entry.txt read-back mismatch");
-if (process.argv.includes("--check"))
-  console.log(`${LINE.length}/${MAX} chars, one sentence, read-back ok`);
-else console.log(LINE);
+const mode = process.argv.includes("--check") ? "checked" : "written";
+console.log(`${LINE.length}/${MAX} chars ${mode}, one sentence, read-back ok`);
