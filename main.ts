@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Whisk a spoon of peanut butter, chili crisp and lime into the hot broth, then top with a jammy egg and crushed peanuts — silky, fiery, bright, and suddenly ramen-bar rich.";
+  "Whisk a spoonful of peanut butter, chili crisp and lime into the hot broth, top with a jammy egg and crushed peanuts, and tell no one your ramen bar is a kettle.";
 const MAX = 180;
 
 if (!LINE.trim() || LINE.length > MAX || /[\r\n]/.test(LINE))
